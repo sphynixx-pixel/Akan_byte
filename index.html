@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Akan Name Generator</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>Akan Name Generator 🔥</h1>
+    <p class="subtitle">Discover your Ghanaian identity based on your birth day!</p>
+
+    <form id="akanForm" novalidate>
+      <label for="birthdate">Select your birthdate:</label>
+      <input type="date" id="birthdate" name="birthdate" required />
+
+      <label>Choose your gender:</label>
+      <div class="gender-options">
+        <label class="gender-btn">
+          <input type="radio" name="gender" value="male" />
+          <span>♂ Male</span>
+        </label>
+        <label class="gender-btn">
+          <input type="radio" name="gender" value="female" />
+          <span>♀ Female</span>
+        </label>
+      </div>
+
+      <button type="submit" class="submit-btn">💫 Reveal My Akan Name</button>
+    </form>
+
+    <div id="resultCard" class="hidden">
+      <h2>Your Akan Name Is:</h2>
+      <p id="akanNameDisplay"></p>
+      <p id="dayOfWeekDisplay"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
